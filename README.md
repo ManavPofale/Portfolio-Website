@@ -1,63 +1,43 @@
-# 🌐 Personal Portfolio Website:
+# Manav Pofale — Portfolio
 
-Welcome to my personal portfolio website! This project showcases my skills, projects, education, and achievements as an aspiring Software Development Engineer (SDE) and Full Stack Developer.
+A responsive portfolio built with React, TypeScript, Vite, Lucide and GSAP. It uses an editorial black and silver layout, scroll-triggered reveals, and reduced-motion support.
 
-## 🚀 Features:
+## Run locally
 
-* Responsive design for desktop, tablet, and mobile devices
-* Modern and clean user interface
-* About Me section
-* Skills section
-* Projects showcase
-* Education and certifications
-* Contact section
-* Smooth scrolling and interactive animations
+Install Node.js 20.19+ or 22.12+, then run:
 
-## 🛠️ Tech Stack:
-
-**Frontend**:-
-
-* HTML5
-* CSS3
-* JavaScript (ES6)
-
-## 📂 Project Structure:
-
-```
-portfolio-website/
-│
-├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
-├── assets/
-│   ├── images/
-│   └── icons/
-└── README.md
+```sh
+npm install
+npm run dev
 ```
 
-## 💻 Getting Started
+In PowerShell, use `npm.cmd` if the execution policy blocks the `npm` script shim:
 
-1. Clone the repository.
+```powershell
+npm.cmd install
+npm.cmd run dev
+```
 
-2. Open the project folder.
+To create and preview a production build:
 
-3. Open `index.html` in your browser.
+```sh
+npm run build
+npm run preview
+```
 
-No additional setup or installation is required.
+## Content and assets
 
-## 📌 Future Improvements
+- `src/data/profile.ts` contains the supplied profile details, verified project notes, technology lists and existing profile links.
+- `src/components/` contains the page sections, experience, resume link, achievements, certifications and GSAP/ScrollTrigger motion setup.
+- `src/styles.css` contains the responsive visual system and reduced-motion CSS.
+- `public/assets/continuum.webp` is the original hero artwork.
+- `public/assets/manav-profile-photo.jpg` is the locally served color profile photo used in the hero.
+- `public/assets/Manav-Pofale-Resume.pdf` is the resume supplied for this portfolio.
+- `public/assets/credentials/` contains the supplied AWS Academy, HackerRank, NPTEL and CodeAlpha offer, internship and recommendation documents.
+- ModelVault's README lists its screenshots as future additions, so project cards show architecture summaries instead of product screenshots.
+- Experience, coding figures, hackathons and credential names are transcribed from the supplied resume and attached documents.
+- Project details and metrics are drawn from the resume and linked repository READMEs. They describe reported run results, system configuration and test fixtures, not independent performance measurements.
 
-* Dark/Light mode toggle
-* Project filtering
-* Blog section
-* Downloadable resume
-* Contact form with backend integration
-* Improved animations and accessibility
+## Content not added
 
-## 👨‍💻 Author
-
-**Manav Pofale**
-
-Aspiring Software Development Engineer passionate about web development, problem solving, and building impactful software.
+No unlisted roles, credentials, or coding-profile URLs have been added. The supplied resume PDF is available from the hero download button.

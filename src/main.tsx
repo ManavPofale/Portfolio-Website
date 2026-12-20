@@ -1,0 +1,12 @@
+import React from 'react'
+import { createRoot } from 'react-dom/client'
+import Header from './components/Header'
+import Hero from './components/Hero'
+import Projects from './components/Projects'
+import About from './components/About'
+import Experience from './components/Experience'
+import Achievements from './components/Achievements'
+import Contact from './components/Contact'
+import ScrollMotion from './components/ScrollMotion'
+import './styles.css'
+createRoot(document.getElementById('root')!).render(<React.StrictMode><ScrollMotion/><Header/><main><Hero/><Projects/><Experience/><About/><Achievements/><Contact/></main></React.StrictMode>)
