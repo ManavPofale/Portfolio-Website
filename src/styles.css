@@ -278,4 +278,8 @@ button:focus-visible,a:focus-visible{outline-color:var(--accent-bright)}
 .hero-token-icon{background:linear-gradient(145deg,#a96f4d20,#0b0a09)}
 .hero-token-copy strong{color:#edc4a5}
 .scroll-progress{background:linear-gradient(90deg,#9a6442,var(--accent-bright))}
+.credential-actions{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.credential-actions .certification-link{color:var(--accent-bright)}
+.credential-actions .certification-link:hover{color:#fff}
+@media(max-width:720px){.credential-actions{grid-column:2;flex-direction:row;flex-wrap:wrap;gap:8px 14px}.credential-actions .certification-link{font-size:9px}}
 @media(prefers-reduced-motion:reduce){.hero-art{filter:sepia(.12) saturate(.8)}}

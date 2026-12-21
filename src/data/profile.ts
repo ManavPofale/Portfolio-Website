@@ -96,7 +96,7 @@ export const codingProfiles = [
 ]
 
 export const certifications = [
-  { name: 'McKinsey.org Forward Program', detail: 'McKinsey.org · Digital badge · Issued Dec 10, 2026 · Credential ID 3c80d3d0-08c0-4e4c-99bd-77a5fed434d5', file: 'https://www.credly.com/earner/earned/badge/3c80d3d0-08c0-4e4c-99bd-77a5fed434d5', linkLabel: 'Verify badge' },
+  { name: 'McKinsey.org Forward Program', detail: 'McKinsey.org · Certificate of completion · Issued Dec 10, 2026', file: 'assets/credentials/mckinsey-forward-program-certificate.png', linkLabel: 'View certificate', verifyUrl: 'https://www.credly.com/earner/earned/badge/3c80d3d0-08c0-4e4c-99bd-77a5fed434d5' },
   { name: 'Introduction to machine learning concepts', detail: 'Microsoft Learn · Module assessment passed · Completed Jul 17, 2026', file: 'https://learn.microsoft.com/en-in/users/manavpofale-6870/achievements?source=docs', linkLabel: 'View achievement' },
   { name: 'AWS Academy Graduate — Cloud Foundations', detail: 'Training badge · 20 hours · 26 Sep 2026', file: 'assets/credentials/aws-academy-cloud-foundations.pdf' },
   { name: 'JavaScript (Intermediate)', detail: 'HackerRank skill certificate · 15 Jul 2026', file: 'assets/credentials/hackerrank-javascript-intermediate.pdf' },

@@ -2,7 +2,7 @@ import { ArrowUpRight, Award, BadgeCheck, BrainCircuit, Braces, CloudCog, Code2,
 import { achievements, certifications, codingProfiles, competitionCertificates, hackathons, profile } from '../data/profile'
 
 const credentialSymbols = [
-  { name: 'McKinsey.org Forward', label: 'Digital badge', icon: Award, href: 'https://www.credly.com/earner/earned/badge/3c80d3d0-08c0-4e4c-99bd-77a5fed434d5' },
+  { name: 'McKinsey.org Forward', label: 'Certificate', icon: Award, href: 'assets/credentials/mckinsey-forward-program-certificate.png' },
   { name: 'AWS Cloud Foundations', label: 'AWS Academy', icon: CloudCog, href: 'assets/credentials/aws-academy-cloud-foundations.pdf' },
   { name: 'Machine learning concepts', label: 'Microsoft Learn', icon: BrainCircuit, href: 'https://learn.microsoft.com/en-in/users/manavpofale-6870/achievements?source=docs' },
   { name: 'Computer Networks', label: 'NPTEL ? SWAYAM', icon: Network, href: 'assets/credentials/nptel-computer-networks-internet-protocol.jpg' },
@@ -45,7 +45,7 @@ export default function Achievements() {
         </div>
       </div>
       <div className="certification-list">
-        {certifications.map((credential, index) => <article className="certification-card" key={credential.name} data-reveal><div className="certification-symbol"><BadgeCheck size={19} strokeWidth={1.5} /></div><div><span className="micro-label">CERTIFICATE / {String(index + 1).padStart(2, '0')}</span><h3>{credential.name}</h3><p>{credential.detail}</p></div><a className="certification-link" href={credential.file.startsWith('http') ? credential.file : `${import.meta.env.BASE_URL}${credential.file}`} target="_blank" rel="noreferrer">{credential.linkLabel ?? 'View file'} <ArrowUpRight size={14} /></a></article>)}
+        {certifications.map((credential, index) => <article className="certification-card" key={credential.name} data-reveal><div className="certification-symbol"><BadgeCheck size={19} strokeWidth={1.5} /></div><div><span className="micro-label">CERTIFICATE / {String(index + 1).padStart(2, '0')}</span><h3>{credential.name}</h3><p>{credential.detail}</p></div><div className="credential-actions"><a className="certification-link" href={credential.file.startsWith('http') ? credential.file : `${import.meta.env.BASE_URL}${credential.file}`} target="_blank" rel="noreferrer">{credential.linkLabel ?? 'View file'} <ArrowUpRight size={14} /></a>{credential.verifyUrl && <a className="certification-link" href={credential.verifyUrl} target="_blank" rel="noreferrer">Verify badge <ArrowUpRight size={14} /></a>}</div></article>)}
       </div>
       <div className="competition-certificates-block" data-reveal>
         <div className="subsection-heading"><div className="achievement-icon"><Award size={18} /></div><div><span className="micro-label">HACKATHON / COMPETITION CERTIFICATES</span><h3>Participation records</h3></div></div>
